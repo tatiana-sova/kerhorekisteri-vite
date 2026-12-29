@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>kerhorekisteri-vite</title>
+  </head>
+  <body>
+
+    <h1>Kerhorekisteri</h1>
+    <p id="status"></p>
+    <section id="stats"></section>
+
+    <form id="form">
+        <input name="firstName" placeholder="Etunimi">
+        <input name="lastName" placeholder="Sukunimi">
+        <input name="email" placeholder="Sähköposti">
+        <input name="birthYear" type="number" placeholder="Syntymävuosi">
+        <button>Lisää jäsen</button>
+        <p id="error" class="error"></p>
+    </form>
+
+    <input id="search" placeholder="Hae nimellä tai kaupungilla">
+    <ul id="list"></ul>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
